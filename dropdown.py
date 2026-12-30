@@ -1,4 +1,5 @@
 """Select:  we have total three types of select methods we should pass the dropdown element
+
                           Select(dropdown_element).select_by_visible_text()
                           Select(dropdown_element).select_by_value()
                           Select(dropdown_element).select_by_index()
@@ -13,7 +14,8 @@
                           Select(dropdown_element).first_selected_option
                           Select(dropdown_element).all_selected_options
 
-                          """
+
+"""
 
 
 
