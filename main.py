@@ -16,7 +16,7 @@ if __name__ == '__main__':
 a = 20
 
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
-
+b = 20
 # this will not create any conflict while pushing
 
 # I am adding this in merging
