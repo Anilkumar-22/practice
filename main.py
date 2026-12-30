@@ -14,6 +14,9 @@ if __name__ == '__main__':
     print_hi('PyCharm')
 # It will raise the conflict
 a = 20
+
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
 
 # this will not create any conflict while pushing
+
+# I am adding this in merging
