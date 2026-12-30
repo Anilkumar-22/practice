@@ -2,7 +2,11 @@
 
 # Press Shift+F10 to execute it or replace it with your code.
 # Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+<<<<<<< HEAD
 # This will create conflict in pushing
+=======
+# Hello
+>>>>>>> 9b03b84 (Commit)
 
 def print_hi(name):
     # Use a breakpoint in the code line below to debug your script.
