@@ -17,7 +17,7 @@ driver.find_element(By.XPATH, '//button[@id = "submit" and @class = "btn"]').cli
 
 if "logged-in-successfully" in driver.current_url:
     print("Logged in successfully")
-
+# I am changing other should rebase work
 print(driver.find_element(By.XPATH, '//a[text() = "Log out"]').get_attribute("class"))
 print(driver.find_element(By.XPATH, '//a[text() = "Log out"]').tag_name)
 driver.close()
