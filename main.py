@@ -14,7 +14,7 @@ if __name__ == '__main__':
     print_hi('PyCharm')
 # It will raise the conflict
 a = 20
-b = 10
+b = 20
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
 b = 20
 # this will not create any conflict while pushing
